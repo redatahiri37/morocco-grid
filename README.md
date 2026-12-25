@@ -20,7 +20,7 @@ repository's `data/morocco/power-plants.geojson`:
 | Akhfennir wind | placed about 140 km from the wind farm, split in two 100 MW phases (197 MW in all) |
 | Hassan I dam | placed about 180 km from the dam |
 | Idriss I dam | placed about 70 km away |
-| Tahaddart | placed about 40 km away |
+| Tahaddart | placed about 50 km away |
 | Taza wind | 150 MW; the farm has 27 turbines, 87 MW |
 | Nador West Med coal | no such plant is built or planned |
 | Hassan II pumped storage | no such project found |
@@ -68,7 +68,7 @@ it against the energy map first.
 Les deux dépôts tenaient chacun leur liste de centrales, et ces listes avaient
 divergé. Vérifiée centrale par centrale (base WRI, OpenStreetMap, Wikipédia),
 celle d'ici contenait des positions fausses (Akhfennir à environ 140 km,
-barrage Hassan Ier à 180 km, Idriss Ier à 70 km, Tahaddart à 40 km), une
+barrage Hassan Ier à 180 km, Idriss Ier à 70 km, Tahaddart à 50 km), une
 puissance fausse pour Taza (150 MW au lieu de 87) et deux centrales qui
 n'existent pas (charbon de Nador West Med, STEP Hassan II). Les centrales
 manquantes sur la carte énergie y ont été ajoutées après vérification ; les
